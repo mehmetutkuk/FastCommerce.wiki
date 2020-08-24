@@ -1,1 +1,1 @@
-Copyright © fastCommerce
+Copyright © 2020 fastCommerce
